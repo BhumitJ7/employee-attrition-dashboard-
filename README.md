@@ -4,7 +4,7 @@
 
 Employee attrition is one of the costliest and most disruptive challenges an organization can face — replacing skilled talent takes time, money, and institutional knowledge that's hard to rebuild. HR teams need clear visibility into workforce trends: where attrition is concentrated, how compensation compares across roles, and which employee groups need the most attention.
 
-This project uses the **IBM HR Analytics dataset** to build an interactive Power BI dashboard that helps HR managers monitor workforce health, understand attrition drivers, and make data-informed retention decisions.
+This project uses the **IBM HR Analytics dataset** (`HR.xlsx`) to build an interactive Power BI dashboard that helps HR managers monitor workforce health, understand attrition drivers, and make data-informed retention decisions.
 
 ## 🎯 Business Objective
 
@@ -119,21 +119,18 @@ Core DAX functions used: `CALCULATE()`, `DIVIDE()`, `COUNTROWS()`, `AVERAGE()`, 
 Power BI Desktop · DAX · Power Query · Microsoft Excel
 
 ## 📁 Repository Structure
-
-```
-HR-Analytics-Dashboard/
+employee-attrition-dashboard-/
 │
-├── HR_Analytics_Dashboard.pbix
 ├── Dataset/
-│   └── HR_Analytics.csv
+│   └── HR.xlsx
 ├── Images/
 │   ├── Executive_Overview.png
 │   ├── Attrition_Analysis.png
 │   ├── Compensation.png
 │   └── Demographics.png
+├── HR_Analytics_Dashboard.pbix
+├── LICENSE
 └── README.md
-```
-
 ## 🌟 What Makes This Dashboard Valuable
 
 This project is built around business questions, not just charts. Rather than simply visualizing data, it follows an analytical workflow:
@@ -144,14 +141,3 @@ This project is built around business questions, not just charts. Rather than si
 4. **Explore** demographic trends to uncover patterns across employee groups.
 
 This approach demonstrates not just Power BI and DAX proficiency, but the ability to translate business requirements into actionable insight — the skill hiring managers actually look for.
-
-## ✅ Pre-Publish Checklist
-
-- [ ] Rename all visuals with business-friendly titles (no raw column names)
-- [ ] Use consistent colors (e.g., blue = workforce, red = attrition, orange = compensation)
-- [ ] Format all percentages and currency values consistently
-- [ ] Align all visuals and KPI cards evenly
-- [ ] Add a report title and page subtitles
-- [ ] Include screenshots of each dashboard page in the repository
-- [ ] Add a short video or GIF walkthrough if possible
-- [ ] Confirm the Business Insights section against actual dashboard results
